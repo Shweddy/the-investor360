@@ -1,0 +1,69 @@
+# =====================================================================
+# The Investor360 — .gitignore
+# Your real portfolio data NEVER goes into the public repo.
+# =====================================================================
+
+# === Personal vault data — NEVER commit ===
+vault-structure/01-universe/*.md
+vault-structure/02-active-positions/*.md
+vault-structure/03-watchlist/*.md
+vault-structure/04-earnings-archive/*.md
+vault-structure/05-sector-maps/*.md
+vault-structure/06-portfolio/*.md
+vault-structure/07-daily-log/*.md
+ACTIVITY_LOG.md
+INDEX.md
+index.md
+*.private.md
+*-personal.md
+
+# Keep folder structure via .gitkeep
+!**/.gitkeep
+
+# Allow shipping example templates & demo
+!templates/**
+!examples/**
+!docs/**
+
+# === Secrets ===
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+secrets.json
+.claude.json
+
+# === Obsidian local config (user-specific) ===
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace.json.bak
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/.hotreload
+
+# === Claude Code session data ===
+.claude/projects/
+.claude/sessions/
+.claude/shell-snapshots/
+.claude/telemetry/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === Node / build artifacts (in case the CLI roadmap item ships) ===
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
