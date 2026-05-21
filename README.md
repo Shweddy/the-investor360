@@ -22,7 +22,7 @@ Track companies, earnings, thesis evolution, and trades with a structured framew
 
 ```bash
 # 1. Clone into your Obsidian vaults folder
-git clone https://github.com/YOUR_USERNAME/the-investor360.git
+git clone https://github.com/Shweddy/the-investor360.git
 cd the-investor360
 
 # 2. Open as a vault in Obsidian
@@ -144,7 +144,7 @@ When you start using it, your real data goes into `vault-structure/*` — those 
 
 Contributions welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Good first issues are tagged [`good first issue`](https://github.com/YOUR_USERNAME/the-investor360/labels/good%20first%20issue). Some ideas:
+Good first issues are tagged [`good first issue`](https://github.com/Shweddy/the-investor360/labels/good%20first%20issue). Some ideas:
 - Add a sector map template for a sector you know
 - Translate `CLAUDE.md` to another language
 - Improve a template (PR with rationale)
@@ -166,7 +166,7 @@ Good first issues are tagged [`good first issue`](https://github.com/YOUR_USERNA
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_USERNAME/the-investor360&type=Date)](https://star-history.com/#YOUR_USERNAME/the-investor360&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Shweddy/the-investor360&type=Date)](https://star-history.com/#Shweddy/the-investor360&Date)
 
 ---
 

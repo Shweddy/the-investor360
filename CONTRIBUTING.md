@@ -81,4 +81,4 @@ By participating, you agree to abide by the [Code of Conduct](CODE_OF_CONDUCT.md
 
 ## ❓ Questions
 
-Open a [GitHub Discussion](https://github.com/YOUR_USERNAME/the-investor360/discussions) — chat is better than 5 small issues.
+Open a [GitHub Discussion](https://github.com/Shweddy/the-investor360/discussions) — chat is better than 5 small issues.
